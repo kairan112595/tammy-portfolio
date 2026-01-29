@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en" translate="no" data-critters-container>
+  <head><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <meta charset="utf-8">
+    <title>Lumière de Lune, an experiment by the Ici la Lune agency</title>
+    <base href="/">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="apple-mobile-web-app-title" content="Lumière de Lune">
+    <link rel="icon" type="image/png" sizes="48x48" href="https://www.lumieredelune.app/assets/icons/icon-48x48.png">
+    <link rel="canonical" href="https://www.lumieredelune.app">
+    <link rel="preconnect" href="https://mdl-modulae-lumiere-de-lune.s3.us-east-2.amazonaws.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <style>@font-face{font-family:'Poppins';font-style:normal;font-weight:400;font-display:swap;src:url(https://fonts.gstatic.com/s/poppins/v22/pxiEyp8kv8JHgFVrJJnecmNE.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;}@font-face{font-family:'Poppins';font-style:normal;font-weight:400;font-display:swap;src:url(https://fonts.gstatic.com/s/poppins/v22/pxiEyp8kv8JHgFVrJJfecg.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}@font-face{font-family:'Poppins';font-style:normal;font-weight:600;font-display:swap;src:url(https://fonts.gstatic.com/s/poppins/v22/pxiByp8kv8JHgFVrLEj6Z1JlFc-K.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;}@font-face{font-family:'Poppins';font-style:normal;font-weight:600;font-display:swap;src:url(https://fonts.gstatic.com/s/poppins/v22/pxiByp8kv8JHgFVrLEj6Z1xlFQ.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}@font-face{font-family:'Poppins';font-style:normal;font-weight:900;font-display:swap;src:url(https://fonts.gstatic.com/s/poppins/v22/pxiByp8kv8JHgFVrLBT5Z1JlFc-K.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;}@font-face{font-family:'Poppins';font-style:normal;font-weight:900;font-display:swap;src:url(https://fonts.gstatic.com/s/poppins/v22/pxiByp8kv8JHgFVrLBT5Z1xlFQ.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}</style>
+    <!-- Apple Touch Icons -->
+    <link rel="apple-touch-icon" sizes="180x180" href="https://www.lumieredelune.app/assets/icons/icon-180x180.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="https://www.lumieredelune.app/assets/icons/icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="https://www.lumieredelune.app/assets/icons/icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="https://www.lumieredelune.app/assets/icons/icon-72x72.png">
+
+    <!-- Android Icons -->
+    <link rel="icon" type="image/png" sizes="192x192" href="https://www.lumieredelune.app/assets/icons/icon-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="https://www.lumieredelune.app/assets/icons/icon-512x512.png">
+
+    <!-- General Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="https://www.lumieredelune.app/assets/icons/icon-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="https://www.lumieredelune.app/assets/icons/icon-96x96.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://www.lumieredelune.app/assets/icons/icon-16x16.png">
+
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+    <meta property="og:image" content="https://www.lumieredelune.app/assets/lumieredelune-meta-img.webp">
+    <meta property="og:url" content="https://www.lumieredelune.app">
+    <meta property="og:type" content="website">
+
+    <!-- <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Lumière de Lune">
+    <meta name="twitter:description" content="Lumière de Lune is a fictional perfume collection created by Ici la Lune agency. It showcases a poetic 3D universe like a virtual showroom combining text, images, videos, music, and 3D objects, all powered by Drupal, a sophisticated content management tool (CMS).">
+    <meta name="twitter:image" content="https://www.lumieredelune.app/assets/lumieredelune-meta-img.webp">
+    <meta name="twitter:url" content="https://www.lumieredelune.app"> -->
+    <!--<meta name="twitter:player" content="https://www.lumieredelune.app/assets/modulae/demo-3d-square.mp4">
+    <meta name="twitter:player:width" content="960">
+    <meta name="twitter:player:height" content="960">-->
+
+    <meta name="description" content="Lumière de Lune is a fictional perfume collection created by Ici la Lune agency. It showcases a poetic 3D universs like a virtual showroom combining text, images, videos, music, and 3D objects, all powered by Drupal, a sophisticated content management tool (CMS).">
+
+  <style>html,body{margin:0}@media only screen and (min-width: 768px){html,body{height:100dvh;overflow:hidden}}:root{--clr-blue:hsl(202, 100%, 50%);--clr-dark-blue:hsl(216, 53%, 42%)}body{--background-gradient-angle:-45deg;background:linear-gradient(var(--background-gradient-angle),var(--clr-dark-blue) 0%,var(--clr-blue) 100%);background-color:#000;background-repeat:no-repeat;font-family:Poppins;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;-webkit-tap-highlight-color:transparent}@media only screen and (max-width: 759.9px) and (orientation: portrait){body{--background-gradient-angle:-90deg;flex-direction:row;align-items:stretch;justify-content:stretch;min-height:100dvh}}</style><link rel="stylesheet" href="styles.6d34406c152f1627.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="styles.6d34406c152f1627.css"></noscript></head>
+  <body>
+    <app-root></app-root>
+  <script src="runtime.53c80a3fe381924a.js" type="module"></script><script src="polyfills.171efdfaaf434819.js" type="module"></script><script src="main.fc31584343a671f5.js" type="module"></script></body>
+</html>
